@@ -1,0 +1,13 @@
+Shopping List:
+- Apples
+- Bananas
+- Bread
+- Milk
+- Eggs
+- Cheese
+- Tomatoes
+- Lettuce
+- Chicken
+- Rice
+
+Total items: 10
