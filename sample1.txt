@@ -1,0 +1,6 @@
+This is a simple sample text file.
+
+It contains multiple lines of text.
+Some lines are longer than others, providing variety in content.
+
+This file can be used for testing purposes.
